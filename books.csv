@@ -1,0 +1,236 @@
+﻿class,book code,subject,book_name,publisher,quantity
+6,,English,100 Percent English,MTG,5
+6,,English,Oswaal Question Bank,Oswaal,4
+6,,English,All in One English,Arihant,5
+6,,Tamil,Sura Tamil Urainool,Sura,5
+6,,Tamil,Konar Tamil Urai,Konar,4
+6,,Tamil,Tamil Guide,Ganga,5
+6,,Science,100 Percent Science,MTG,5
+6,,Science,Science Question Bank,Oswaal,5
+6,,Science,All in One Science,Arihant,5
+6,,Social Science,100 Percent Social Science,MTG,5
+6,,Social Science,Social Science Question Bank,Oswaal,5
+6,,Social Science,All in One Social Science,Arihant,5
+6,,Maths,100 Percent Mathematics,MTG,5
+6,,Maths,Mathematics,Dhanpat Rai,5
+6,,Maths,Maths Question Bank,Oswaal,5
+6,,AI,Artificial Intelligence,KIPS,5
+6,,AI,AI Student Handbook,CBSE,5
+6,,AI,AI Study Material,CBSE,5
+6,,PET,Physical Education,Evergreen,5
+6,,PET,Physical Education,Saraswati,5
+6,,PET,Physical Education,Full Marks,5
+6,,Computer Science,Cyber Quest,KIPS,5
+6,,Computer Science,Computer with AI,Creative Kids,5
+6,,Computer Science,Computer Science,Goyal Brothers,5
+6,,Hindi,100 Percent Hindi,MTG,5
+6,,Hindi,Hindi Question Bank,Oswaal,5
+6,,Hindi,Hindi Vyakaran,Saraswati,5
+7,,English,100 Percent English,MTG,5
+7,,English,Oswaal Question Bank,Oswaal,5
+7,,English,All in One English,Arihant,5
+7,,Tamil,Sura Tamil Urainool,Sura,5
+7,,Tamil,Konar Tamil Urai,Konar,5
+7,,Tamil,Ganga Tamil Guide,Ganga,5
+7,,Science,100 Percent Science,MTG,5
+7,,Science,Science Question Bank,Oswaal,5
+7,,Science,All in One Science,Arihant,4
+7,,Social Science,100 Percent Social Science,MTG,4
+7,,Social Science,Social Science Question Bank,Oswaal,3
+7,,Social Science,All in One Social Science,Arihant,4
+7,,Maths,100 Percent Mathematics,MTG,5
+7,,Maths,Mathematics,Dhanpat Rai,5
+7,,Maths,Maths Question Bank,Oswaal,5
+7,,AI,Artificial Intelligence,KIPS,5
+7,,AI,AI Student Handbook,CBSE,5
+7,,AI,AI Study Material,CBSE,5
+7,,PET,Physical Education,Evergreen,5
+7,,PET,Physical Education,Saraswati,5
+7,,PET,Physical Education,Full Marks,5
+7,,Computer Science,Cyber Quest,KIPS,5
+7,,Computer Science,Computer Science,Goyal Brothers,5
+7,,Computer Science,Computer Applications,Orange,5
+7,,Hindi,100 Percent Hindi,MTG,5
+7,,Hindi,Hindi Question Bank,Oswaal,5
+7,,Hindi,Hindi Vyakaran,Saraswati,5
+8,,English,100 Percent English,MTG,5
+8,,English,Oswaal Question Bank,Oswaal,5
+8,,English,All in One English,Arihant,4
+8,,Tamil,Sura Tamil Urainool,Sura,4
+8,,Tamil,Konar Tamil Urai,Konar,4
+8,,Tamil,Ganga Tamil Guide,Ganga,3
+8,,Science,100 Percent Science,MTG,5
+8,,Science,Science Question Bank,Oswaal,5
+8,,Science,All in One Science,Arihant,5
+8,,Social Science,100 Percent Social Science,MTG,5
+8,,Social Science,Social Science Question Bank,Oswaal,4
+8,,Social Science,All in One Social Science,Arihant,5
+8,,Maths,100 Percent Mathematics,MTG,5
+8,,Maths,Mathematics,Dhanpat Rai,5
+8,,Maths,Maths Question Bank,Oswaal,5
+8,,AI,Artificial Intelligence,KIPS,5
+8,,AI,AI Student Handbook,CBSE,5
+8,,AI,AI Study Material,CBSE,5
+8,,PET,Physical Education,Evergreen,5
+8,,PET,Physical Education,Saraswati,5
+8,,PET,Physical Education,Full Marks,5
+8,,Computer Science,Cyber Quest,KIPS,5
+8,,Computer Science,Computer Science,Goyal Brothers,5
+8,,Computer Science,Computer Applications,Orange,5
+8,,Hindi,100 Percent Hindi,MTG,5
+8,,Hindi,Hindi Question Bank,Oswaal,5
+8,,Hindi,Hindi Vyakaran,Saraswati,5
+9,,English,All in One English,Arihant,5
+9,,English,Question Bank English,Oswaal,4
+9,,English,English Question Bank,Educart,5
+9,,Tamil,Sura Tamil Urainool,Sura,5
+9,,Tamil,Konar Tamil Urai,Konar,4
+9,,Tamil,Ganga Tamil Guide,Ganga,5
+9,,Science,All in One Science,Arihant,5
+9,,Science,Science Question Bank,Oswaal,5
+9,,Science,Science Question Bank,Educart,5
+9,,Social Science,All in One Social Science,Arihant,5
+9,,Social Science,Social Science Question Bank,Oswaal,5
+9,,Social Science,Social Science Question Bank,Educart,4
+9,,Maths,Mathematics,Dhanpat Rai,5
+9,,Maths,Mathematics Question Bank,Oswaal,5
+9,,Maths,Mathematics Question Bank,Educart,5
+9,,AI,Artificial Intelligence,KIPS,5
+9,,AI,AI Student Handbook,CBSE,5
+9,,AI,AI Study Material,CBSE,5
+9,,PET,Physical Education,Evergreen,5
+9,,PET,Physical Education,Saraswati,5
+9,,PET,Physical Education,Full Marks,5
+9,,Computer Science,Computer Science,Dhanpat Rai,5
+9,,Computer Science,Cyber Quest,KIPS,5
+9,,Computer Science,Computer Science,Goyal Brothers,5
+9,,Hindi,All in One Hindi,Arihant,5
+9,,Hindi,Hindi Question Bank,Oswaal,5
+9,,Hindi,Hindi Vyakaran,Saraswati,5
+10,,English,All in One English Language & Literature,Arihant,5
+10,,English,CBSE English Question Bank,Oswaal,5
+10,,English,English Question Bank,Educart,5
+10,,Tamil,Tamil Class 10 Guide,Sura,5
+10,,Tamil,Tamil Guide,Konar,5
+10,,Tamil,Tamil Guide,Ganga,5
+10,,Science,All in One Science,Arihant,5
+10,,Science,Science Question Bank,Oswaal,5
+10,,Science,Science Question Bank,Educart,5
+10,,Social Science,All in One Social Science,Arihant,5
+10,,Social Science,Social Science Question Bank,Oswaal,5
+10,,Social Science,Social Science Question Bank,Educart,5
+10,,Mathematics,Mathematics Class 10,Dhanpat Rai,5
+10,,Mathematics,All in One Mathematics,Arihant,5
+10,,Mathematics,Mathematics Question Bank,Oswaal,5
+10,,Artificial Intelligence (417),Artificial Intelligence – Class 10,Dhanpat Rai,5
+10,,Artificial Intelligence (417),Artificial Intelligence – Code 417,S.K. Kataria & Sons,5
+10,,Artificial Intelligence (417),All in One Artificial Intelligence,Arihant,5
+10,,Physical Education (PET),Physical Education Class 10,Evergreen,5
+10,,Physical Education (PET),Physical Education,Saraswati,5
+10,,Physical Education (PET),Physical Education,Full Marks,5
+10,,Computer Science,Computer Applications,KIPS,5
+10,,Computer Science,Cyber Quest,KIPS,5
+10,,Computer Science,Computer Science,Goyal Brothers,5
+10,,Hindi,All in One Hindi-A,Arihant,5
+10,,Hindi,Hindi Question Bank,Oswaal,5
+10,,Hindi,Hindi Question Bank,Educart,5
+11,,English,Hornbill,NCERT,5
+11,,English,All in One English Core XI,Arihant,5
+11,,English,English Question Bank XI,Oswaal,5
+11,,English,Snapshots,NCERT,5
+11,,English,Together with English Core XI,Rachna Sagar,5
+11,,Tamil,Class 11 Tamil Textbook,Tamil Nadu Textbook Corporation,5
+11,,Tamil,Tamil Guide XI,Sura,5
+11,,Tamil,Tamil Guide XI,Konar,5
+11,,Tamil,Tamil Guide XI,Ganga Publications,5
+11,,Mathematics,Mathematics Class 11,NCERT,5
+11,,Mathematics,Mathematics Class 11,Dhanpat Rai,5
+11,,Mathematics,Mathematics Class 11,Bharati Bhawan,5
+11,,Mathematics,Mathematics Class 11,Cengage India,5
+11,,Physics,Physics Part I & II,NCERT,5
+11,,Physics,New Simplified Physics XI,Dhanpat Rai,5
+11,,Physics,Concepts of Physics Volume 1,Bharati Bhawan,5
+11,,Physics,Physics for Class 11,Pradeep Publications,5
+11,,Chemistry,Chemistry Part I & II,NCERT,5
+11,,Chemistry,Modern ABC of Chemistry XI,Modern Publishers,5
+11,,Chemistry,Comprehensive Chemistry XI,Laxmi Publications,5
+11,,Chemistry,ABC Chemistry Class 11,Pradeep Publications,5
+11,,Computer Science,Computer Science with Python XI,Dhanpat Rai,5
+11,,Computer Science,Computer Science with Python XI,Sultan Chand,5
+11,,Computer Science,Computer Science XI,KIPS,5
+11,,Computer Science,Computer Science with Python XI,Goyal Brothers Prakashan,5
+11,,Biology,Biology Class 11,NCERT,5
+11,,Biology,Trueman's Elementary Biology XI,Trueman,5
+11,,Biology,Biology Class 11,Dinesh Publications,5
+11,,Biology,Biology for Class 11,Pradeep Publications,5
+11,,Artificial Intelligence,Artificial Intelligence Class XI – Code 843,CBSE,5
+11,,Artificial Intelligence,Artificial Intelligence XI,Orange Education,5
+11,,Artificial Intelligence,Artificial Intelligence XI,KIPS,5
+11,,Artificial Intelligence,Artificial Intelligence Class 11,KIPS,5
+11,,Artificial Intelligence,CBSE AI Student Handbook XI,CBSE,5
+11,,Data Science,Data Science Student Handbook XI,CBSE,5
+11,,Data Science,Data Science XI,KIPS,5
+11,,Data Science,Data Science XI,Orange Education,5
+11,,Data Science,Data Science Class 11,KIPS,5
+11,,Data Science,CBSE Data Science Study Materials,CBSE,5
+11,,Economics,Statistics for Economics XI,NCERT,5
+11,,Economics,Introductory Microeconomics XI,NCERT,5
+11,,Economics,Economics XI,VK Global Publications,5
+11,,Economics,Economics Class 11,S. Chand Publishing,5
+11,,Accountancy,Financial Accounting Part I & II,NCERT,5
+11,,Accountancy,Double Entry Book Keeping XI,Sultan Chand,5
+11,,Accountancy,Accountancy XI,Arya Publications,5
+11,,Accountancy,Accountancy Class 11,S. Chand Publishing,5
+11,,Business Studies,Business Studies XI,NCERT,5
+11,,Business Studies,Business Studies XI,VK Global Publications,5
+11,,Business Studies,Business Studies XI,Kalyani Publishers,5
+11,,Business Studies,Business Studies Class 11,S. Chand Publishing,5
+12,,English,Flamingo,NCERT,5
+12,,English,Vistas,NCERT,5
+12,,English,All in One English Core XII,Arihant,5
+12,,English,Together with English Core XII,Rachna Sagar,5
+12,,Tamil,Class 12 Tamil Textbook,Tamil Nadu Textbook Corporation,5
+12,,Tamil,Tamil Guide XII,Sura,5
+12,,Tamil,Tamil Guide XII,Konar,5
+12,,Tamil,Tamil Guide XII,Ganga Publications,5
+12,,Mathematics,Mathematics Part I & II,NCERT,5
+12,,Mathematics,Mathematics Class 12,Dhanpat Rai,5
+12,,Mathematics,Mathematics Class 12,Bharati Bhawan,5
+12,,Mathematics,Mathematics Class 12,Cengage India,5
+12,,Physics,Physics Part I & II,NCERT,5
+12,,Physics,New Simplified Physics XII,Dhanpat Rai,5
+12,,Physics,Concepts of Physics Volume 2,Bharati Bhawan,5
+12,,Physics,Physics for Class 12,Pradeep Publications,5
+12,,Chemistry,Chemistry Part I & II,NCERT,5
+12,,Chemistry,Modern ABC of Chemistry XII,Modern Publishers,5
+12,,Chemistry,Comprehensive Chemistry XII,Laxmi Publications,5
+12,,Chemistry,ABC Chemistry Class 12,Pradeep Publications,5
+12,,Computer Science,Computer Science with Python XII,Dhanpat Rai,5
+12,,Computer Science,Computer Science with Python XII,Sultan Chand,5
+12,,Computer Science,Computer Science XII,KIPS,5
+12,,Computer Science,Computer Science with Python XII,Goyal Brothers Prakashan,5
+12,,Biology,Biology Class 12,NCERT,5
+12,,Biology,Trueman's Elementary Biology XII,Trueman,5
+12,,Biology,Biology Class 12,Dinesh Publications,5
+12,,Biology,Biology for Class 12,Pradeep Publications,5
+12,,Artificial Intelligence,Artificial Intelligence Class XII – Code 843,CBSE,5
+12,,Artificial Intelligence,Artificial Intelligence XII,KIPS,5
+12,,Artificial Intelligence,Artificial Intelligence XII,Orange Education,5
+12,,Artificial Intelligence,Artificial Intelligence Class 12,KIPS,5
+12,,Artificial Intelligence,CBSE AI Study Materials,CBSE,5
+12,,Data Science,Data Science Student Handbook XII,CBSE,5
+12,,Data Science,Data Science XII,KIPS,5
+12,,Data Science,Data Science XII,Orange Education,5
+12,,Data Science,Data Science Class 12,KIPS,5
+12,,Economics,Introductory Macroeconomics XII,NCERT,5
+12,,Economics,Indian Economic Development XII,NCERT,5
+12,,Economics,Economics XII,VK Global Publications,5
+12,,Economics,Economics Class 12,S. Chand Publishing,5
+12,,Accountancy,Accountancy Part I & II,NCERT,5
+12,,Accountancy,Double Entry Book Keeping XII,Sultan Chand,5
+12,,Accountancy,Accountancy XII,Arya Publications,5
+12,,Accountancy,Accountancy Class 12,S. Chand Publishing,5
+12,,Business Studies,Business Studies Part I & II,NCERT,5
+12,,Business Studies,Business Studies XII,VK Global Publications,5
+12,,Business Studies,Business Studies XII,Kalyani Publishers,5
+12,,Business Studies,Business Studies Class 12,S. Chand Publishing,5
